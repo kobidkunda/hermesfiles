@@ -1,0 +1,15 @@
+# Browser Configuration
+
+## Visibility
+Visible browser required for session persistence and anti-403 verification.
+
+## Paths
+- Profile: `/home/biolastic/hermes/browser/profile/`
+- Downloads: `/home/biolastic/hermes/browser/downloads/`
+- Screenshots: `/home/biolastic/hermes/browser/screenshots/`
+
+## Stealth Strategy
+1. Use Camoufox for header and fingerprint spoofing.
+2. Rotate User-Agents between crawls.
+3. Preserve session cookies in the profile directory to avoid re-login friction.
+4. Add jitter to navigation timing.

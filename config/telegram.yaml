@@ -1,0 +1,23 @@
+bot_token: ${TELEGRAM_BOT_TOKEN}
+
+groups:
+  main: -1003880137437
+  strategist: -5054852441
+  ads: -5051733606
+  health: -5163424731
+  procurements: -5120044386
+  community: -5240331279
+
+routing:
+  enforce_group_isolation: true
+  no_agent_to_agent_direct_chat: true
+  escalate_via_main: true
+  group_to_agent:
+    main: main
+    strategist: strategist
+    ads: ads
+    health: health
+    procurements: procurement
+    community: community
+  header_format: "[{type}] [{priority}] [{skill}] [{timestamp}]"
+  timezone: IST

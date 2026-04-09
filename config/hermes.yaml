@@ -1,0 +1,41 @@
+runtime:
+  name: biolastic
+  user: biolastic
+  root: /home/biolastic/hermes
+  profiles_enabled: false
+  single_config_root: true
+  browser_visible: true
+  telegram_primary_surface: true
+
+logging:
+  level: info
+  file: /home/biolastic/hermes/ops/logs/runtime.log
+  root_actions_file: /home/biolastic/hermes/ops/logs/root-actions.log
+
+paths:
+  agents: /home/biolastic/hermes/agents
+  skills: /home/biolastic/hermes/skills
+  tasks: /home/biolastic/hermes/ops/tasks
+  reports: /home/biolastic/hermes/ops/reports
+  briefs: /home/biolastic/hermes/ops/briefs
+  approvals: /home/biolastic/hermes/ops/approvals
+  audits: /home/biolastic/hermes/ops/audits
+  runbooks: /home/biolastic/hermes/ops/runbooks
+  metrics: /home/biolastic/hermes/ops/metrics
+  logs: /home/biolastic/hermes/ops/logs
+  memory: /home/biolastic/hermes/memory
+  browser: /home/biolastic/hermes/browser
+  mcp: /home/biolastic/hermes/mcp
+  config: /home/biolastic/hermes/config
+  backups: /home/biolastic/hermes/backups
+  runtime_run: /home/biolastic/hermes/runtime/run
+  runtime_tmp: /home/biolastic/hermes/runtime/tmp
+  runtime_pids: /home/biolastic/hermes/runtime/pids
+  runtime_locks: /home/biolastic/hermes/runtime/locks
+
+enforcement:
+  one_runtime_only: true
+  file_backed_outputs: true
+  specialist_skills_only: true
+  main_orchestrator_only: true
+  root_bridge_only: true

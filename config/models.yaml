@@ -1,0 +1,36 @@
+tiers:
+  pro:
+    model: claude-opus-4-6
+    priority: 1
+  flash:
+    model: claude-sonnet-4-6
+    priority: 2
+  lite:
+    model: claude-haiku-4-5-20251001
+    priority: 3
+  fallback:
+    model: gemini-pro-1.5
+    priority: 4
+
+assignments:
+  main: pro
+  strategist:
+    default: pro
+    crawl: lite
+    fast_checks: flash
+  ads:
+    default: pro
+    sanity_checks: flash
+  health:
+    default: flash
+    fallback: lite
+  procurement:
+    default: flash
+    fallback: lite
+  community:
+    default: flash
+  failover_order:
+    - pro
+    - flash
+    - lite
+    - fallback

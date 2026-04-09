@@ -1,0 +1,13 @@
+[Unit]
+Description=Hermes runtime daemon
+After=default.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/biolastic/hermes
+ExecStart=/usr/bin/python3 /home/biolastic/hermes/runtime/run/hermes_daemon.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target

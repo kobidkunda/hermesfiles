@@ -1,0 +1,61 @@
+agents:
+  main:
+    skills:
+      - lead-triage
+      - daily-marketing-report
+      - custom-print-brief
+      - command-router
+      - approval-manager
+      - task-rerun
+      - model-manager
+      - report-publisher
+
+  strategist:
+    skills:
+      - competitor-watch
+      - ga4-anomaly-review
+      - lagging-analysis
+      - weekly-growth-review
+      - search-console-opportunity-miner
+      - landing-page-audit
+      - biolastic-strategist-master
+      - deerflow-research
+
+  ads:
+    skills:
+      - roi-review
+      - facebook-ads-sanity-check
+      - campaign-diagnosis
+      - creative-fatigue-check
+      - audience-overlap-check
+      - social-media-poster
+      - utm-manager
+
+  health:
+    skills:
+      - health-monitor
+      - mcp-health-check
+      - service-health-check
+      - browser-health-check
+      - backup-verification
+      - cron-verification
+      - incident-retry
+      - 403-watchdog
+
+  procurement:
+    skills:
+      - abandoned-cart-recovery
+      - sample-kit-followup
+      - google-workspace-ops
+      - vendor-research
+      - quote-leakage-review
+      - procurement-report
+
+  community:
+    skills:
+      - community-inbox-monitor
+      - comment-monitor
+      - dm-triage
+      - reply-draft
+      - sentiment-route
+      - review-request
